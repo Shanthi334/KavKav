@@ -1,5 +1,9 @@
 package Practice1;
 
-public class Amazon1 {
+public class Amazon1 
+{
+	public static void main(String[] args) {
+		System.out.println("Hi123");
+	}
 
 }
